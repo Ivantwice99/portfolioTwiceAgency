@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:56:58.289Z",
+  "updatedAt": "2026-12-03T15:05:36.465Z",
   "source": "youtube-public-snapshot",
   "channels": [
     {
@@ -10,52 +10,52 @@
       "channelId": "UCq2Nmwq8IhC-ztBoKIs4Qsg",
       "thumbnail": "https://yt3.googleusercontent.com/5R90g75WYI0sYclhuF_fMFX9Z_cPlrr0mJckYHkhl78BOa1RHfj6Iu_nLsMxRU9Ar1Fv8dxs5Q=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "10320021",
+        "viewCount": "10327719",
         "subscriberCount": "19300",
-        "videoCount": "330"
+        "videoCount": "331"
       },
-      "latestTitle": "Intentó Robar Antes de Abordar y la POLICÍA Arruinó su Viaje (¡GRAVE ERROR!)",
+      "latestTitle": "Turistas ARROGANTES Creen que de Vacaciones No Hay Reglas… y lo Pagan MUY CARO",
       "recent": {
         "views": 0,
-        "likes": 750,
+        "likes": 687,
         "sample": 6
       },
       "videos": [
         {
+          "id": "xnEPyjdiXQY",
+          "title": "Turistas ARROGANTES Creen que de Vacaciones No Hay Reglas… y lo Pagan MUY CARO",
+          "viewCount": "0",
+          "likeCount": "92"
+        },
+        {
           "id": "4LPYLHd6Nxo",
           "title": "Intentó Robar Antes de Abordar y la POLICÍA Arruinó su Viaje (¡GRAVE ERROR!)",
           "viewCount": "0",
-          "likeCount": "79"
+          "likeCount": "82"
         },
         {
           "id": "i5Q9TKkpYqU",
           "title": "El Berrinche en el Aeropuerto que Terminó en Arresto Inmediato",
           "viewCount": "0",
-          "likeCount": "113"
+          "likeCount": "119"
         },
         {
           "id": "NYOajpXB3Kg",
           "title": "Solo Tenía que Guardar Silencio… y Terminó Esposada",
           "viewCount": "0",
-          "likeCount": "118"
+          "likeCount": "119"
         },
         {
           "id": "ptmDMAp39lI",
           "title": "Usaron la Excusa de Ser Hijas de POLICÍA y Todo Salió Mal (¡PÉSIMA IDEA!)",
           "viewCount": "0",
-          "likeCount": "127"
+          "likeCount": "130"
         },
         {
           "id": "75SII8qB2-M",
           "title": "La Excusa Más Absurda para NO Salir del Restaurante (Karens Fuera de CONTROL)",
           "viewCount": "0",
-          "likeCount": "143"
-        },
-        {
-          "id": "pVV1eFMF010",
-          "title": "Se Creen DUEÑOS del AEROPUERTO… Hasta Que Llega el Karma Instantáneo",
-          "viewCount": "0",
-          "likeCount": "170"
+          "likeCount": "145"
         }
       ],
       "source": "youtube-public-snapshot"
@@ -68,14 +68,14 @@
       "channelId": "UCEMXB9t_RqxXjSmWER1cPsw",
       "thumbnail": "https://yt3.ggpht.com/LRf1OW0txRPzsAg43UU2Aqc-6kXxjnvdoF38itrocglVhWTx--j3jiKOXlb_D35PjnMO9QT2FN1Mfw=s1600-c-fcrop64=1,00002000ffffdfff-rw-nd-v1",
       "statistics": {
-        "viewCount": "6552498",
+        "viewCount": "6554613",
         "subscriberCount": "134000",
         "videoCount": "99"
       },
       "latestTitle": "EL PAPA NEGRO – El Secreto MÁS TERRADOR del Vaticano",
       "recent": {
         "views": 0,
-        "likes": 9123,
+        "likes": 9122,
         "sample": 6
       },
       "videos": [
@@ -101,7 +101,7 @@
           "id": "aXpBPvHesMo",
           "title": "Saturno NO Es un Planeta - es una Prisión para Almas",
           "viewCount": "0",
-          "likeCount": "5151"
+          "likeCount": "5150"
         },
         {
           "id": "xWpAKwyP2nw",
@@ -126,7 +126,7 @@
       "channelId": "UCy-aPWvyq50o6sH5rtDJgFQ",
       "thumbnail": "https://yt3.googleusercontent.com/ytc/AIdro_nMdYoxwG2uEsL6nBTHfVJJWktEYST0PWQEyeHFu_I0sA=s88-c-k-c0x00ffffff-no-rj-mo",
       "statistics": {
-        "viewCount": "4819422",
+        "viewCount": "4819732",
         "subscriberCount": "21900",
         "videoCount": "361"
       },
@@ -184,9 +184,9 @@
       "channelId": "UCmNBIEv7uz_zDnZkGfxwasQ",
       "thumbnail": "https://yt3.googleusercontent.com/Qb1-MNczZat1HZ379iIQdB-rL0rButnN8jTGibddWg2nSftYd3gBqng2Uefjn9GEWKux1G1Y=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "43013706",
-        "subscriberCount": "97500",
-        "videoCount": "389"
+        "viewCount": "43061255",
+        "subscriberCount": "97600",
+        "videoCount": "390"
       },
       "latestTitle": "¡PLAN CONTRA MADURO! MOVIMIENTO BÉLICO DESDE PANAMÁ APUNTAN A VENEZUELA",
       "recent": {
@@ -242,17 +242,23 @@
       "channelId": "UCJkKWzALVuCW92ejSscIUFg",
       "thumbnail": "https://yt3.googleusercontent.com/FnFnBp0cVlzkSEuD3onn7-Y1OLH8MDlvviv0trWaxGkaueEkTtH_py5QD1_H7gyRJtCCPCWA-Hc=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "1452901",
+        "viewCount": "1456690",
         "subscriberCount": "7620",
-        "videoCount": "57"
+        "videoCount": "58"
       },
-      "latestTitle": "Probando bálsamos hidratantes y protectores para piel madura para ver cuál supera a la vaselina.",
+      "latestTitle": "v22",
       "recent": {
         "views": 0,
-        "likes": 44,
+        "likes": 39,
         "sample": 6
       },
       "videos": [
+        {
+          "id": "xVbfScKdEc4",
+          "title": "v22",
+          "viewCount": "0",
+          "likeCount": "8"
+        },
         {
           "id": "__IT69-ayy4",
           "title": "Probando bálsamos hidratantes y protectores para piel madura para ver cuál supera a la vaselina.",
@@ -263,7 +269,7 @@
           "id": "l1IRdIM1paY",
           "title": "5 formas respaldadas por la ciencia para aumentar el colágeno después de los 50 (#1 cuesta menos ...",
           "viewCount": "0",
-          "likeCount": "4"
+          "likeCount": "5"
         },
         {
           "id": "P6FtGRkL7Hs",
@@ -282,12 +288,6 @@
           "title": "¿Base líquida o en polvo después de los 50? Las pusimos a prueba en pieles maduras",
           "viewCount": "0",
           "likeCount": "7"
-        },
-        {
-          "id": "zJHSWvFV2jU",
-          "title": "Probamos 7 lociones para la piel flácida: la botella de $15 superó a la de $84",
-          "viewCount": "0",
-          "likeCount": "14"
         }
       ],
       "source": "youtube-public-snapshot"
