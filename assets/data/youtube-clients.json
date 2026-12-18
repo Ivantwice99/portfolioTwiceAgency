@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:56:50.912Z",
+  "updatedAt": "2026-12-18T05:29:59.879Z",
   "source": "youtube-public-snapshot",
   "channels": [
     {
@@ -10,34 +10,40 @@
       "channelId": "UCq2Nmwq8IhC-ztBoKIs4Qsg",
       "thumbnail": "https://yt3.googleusercontent.com/5R90g75WYI0sYclhuF_fMFX9Z_cPlrr0mJckYHkhl78BOa1RHfj6Iu_nLsMxRU9Ar1Fv8dxs5Q=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "10486199",
+        "viewCount": "10495620",
         "subscriberCount": "19300",
-        "videoCount": "336"
+        "videoCount": "337"
       },
-      "latestTitle": "Cuando Te Echan del Hotel y Decides Pelear con la Policía… (SALE MUY MAL)",
+      "latestTitle": "Clientes PREPOTENTE Causan CAOS en Restaurante… (Karma Instantáneo)",
       "recent": {
         "views": 0,
-        "likes": 833,
+        "likes": 713,
         "sample": 6
       },
       "videos": [
         {
+          "id": "Tqs21l94YL0",
+          "title": "Clientes PREPOTENTE Causan CAOS en Restaurante… (Karma Instantáneo)",
+          "viewCount": "0",
+          "likeCount": "52"
+        },
+        {
           "id": "QB3lLtl9l3k",
           "title": "Cuando Te Echan del Hotel y Decides Pelear con la Policía… (SALE MUY MAL)",
           "viewCount": "0",
-          "likeCount": "71"
+          "likeCount": "80"
         },
         {
           "id": "5zZTBKHIbHE",
           "title": "La KAREN que se Creía DUEÑA del Barrio… (Karma Instantáneo)",
           "viewCount": "0",
-          "likeCount": "196"
+          "likeCount": "209"
         },
         {
           "id": "sFfE3xCoK3c",
           "title": "Cuando Te DESPIDEN… y Decides Hacerlo 100 Veces PEOR (Te SALE MUY MAL)",
           "viewCount": "0",
-          "likeCount": "115"
+          "likeCount": "118"
         },
         {
           "id": "aQjftIW3BaA",
@@ -50,12 +56,6 @@
           "title": "Lo Sacaron del AVIÓN… y Luego Agredió a la Aeromoza (GRAN ERROR).",
           "viewCount": "0",
           "likeCount": "159"
-        },
-        {
-          "id": "xnEPyjdiXQY",
-          "title": "Turistas ARROGANTES Creen que de Vacaciones No Hay Reglas… y lo Pagan MUY CARO",
-          "viewCount": "0",
-          "likeCount": "197"
         }
       ],
       "source": "youtube-public-snapshot"
@@ -68,14 +68,14 @@
       "channelId": "UCEMXB9t_RqxXjSmWER1cPsw",
       "thumbnail": "https://yt3.ggpht.com/LRf1OW0txRPzsAg43UU2Aqc-6kXxjnvdoF38itrocglVhWTx--j3jiKOXlb_D35PjnMO9QT2FN1Mfw=s1600-c-fcrop64=1,00002000ffffdfff-rw-nd-v1",
       "statistics": {
-        "viewCount": "6587577",
+        "viewCount": "6588508",
         "subscriberCount": "134000",
         "videoCount": "99"
       },
       "latestTitle": "EL PAPA NEGRO – El Secreto MÁS TERRADOR del Vaticano",
       "recent": {
         "views": 0,
-        "likes": 9161,
+        "likes": 9166,
         "sample": 6
       },
       "videos": [
@@ -83,25 +83,25 @@
           "id": "baD_8URpZcQ",
           "title": "EL PAPA NEGRO – El Secreto MÁS TERRADOR del Vaticano",
           "viewCount": "0",
-          "likeCount": "463"
+          "likeCount": "464"
         },
         {
           "id": "HYY2EP7OmJA",
           "title": "Paracelso y el Conocimiento PROHIBIDO de los Elementales",
           "viewCount": "0",
-          "likeCount": "2082"
+          "likeCount": "2084"
         },
         {
           "id": "mrBMhs-kjj0",
           "title": "¿Por Qué Los Demonios del TALMUD son Tan Aterradores?",
           "viewCount": "0",
-          "likeCount": "567"
+          "likeCount": "568"
         },
         {
           "id": "aXpBPvHesMo",
           "title": "Saturno NO Es un Planeta - es una Prisión para Almas",
           "viewCount": "0",
-          "likeCount": "5168"
+          "likeCount": "5169"
         },
         {
           "id": "xWpAKwyP2nw",
@@ -126,7 +126,7 @@
       "channelId": "UCy-aPWvyq50o6sH5rtDJgFQ",
       "thumbnail": "https://yt3.googleusercontent.com/ytc/AIdro_nMdYoxwG2uEsL6nBTHfVJJWktEYST0PWQEyeHFu_I0sA=s88-c-k-c0x00ffffff-no-rj-mo",
       "statistics": {
-        "viewCount": "4824552",
+        "viewCount": "4824767",
         "subscriberCount": "21900",
         "videoCount": "361"
       },
@@ -184,7 +184,7 @@
       "channelId": "UCmNBIEv7uz_zDnZkGfxwasQ",
       "thumbnail": "https://yt3.googleusercontent.com/Qb1-MNczZat1HZ379iIQdB-rL0rButnN8jTGibddWg2nSftYd3gBqng2Uefjn9GEWKux1G1Y=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "43985287",
+        "viewCount": "43985565",
         "subscriberCount": "97900",
         "videoCount": "403"
       },
@@ -242,14 +242,14 @@
       "channelId": "UCJkKWzALVuCW92ejSscIUFg",
       "thumbnail": "https://yt3.googleusercontent.com/FnFnBp0cVlzkSEuD3onn7-Y1OLH8MDlvviv0trWaxGkaueEkTtH_py5QD1_H7gyRJtCCPCWA-Hc=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "1514307",
-        "subscriberCount": "7730",
+        "viewCount": "1515696",
+        "subscriberCount": "7740",
         "videoCount": "62"
       },
       "latestTitle": "v26 principal",
       "recent": {
         "views": 0,
-        "likes": 58,
+        "likes": 59,
         "sample": 6
       },
       "videos": [
@@ -269,7 +269,7 @@
           "id": "L7mmDGhmfj4",
           "title": "10 marcas coreanas que son MEJORES que las marcas de belleza de lujo y POR QUÉ",
           "viewCount": "0",
-          "likeCount": "14"
+          "likeCount": "15"
         },
         {
           "id": "RDRpSOGzPek",
