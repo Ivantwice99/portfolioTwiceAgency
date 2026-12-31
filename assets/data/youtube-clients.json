@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:34:14.837Z",
+  "updatedAt": "2026-12-31T19:55:25.668Z",
   "source": "youtube-public-snapshot",
   "channels": [
     {
@@ -10,28 +10,34 @@
       "channelId": "UCq2Nmwq8IhC-ztBoKIs4Qsg",
       "thumbnail": "https://yt3.googleusercontent.com/5R90g75WYI0sYclhuF_fMFX9Z_cPlrr0mJckYHkhl78BOa1RHfj6Iu_nLsMxRU9Ar1Fv8dxs5Q=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "10665829",
+        "viewCount": "10671142",
         "subscriberCount": "19400",
-        "videoCount": "342"
+        "videoCount": "343"
       },
-      "latestTitle": "Parejas ARROGANTES Rechazan una Advertencia… y lo Pagan Muy Caro",
+      "latestTitle": "Cuando un Pasajero Descubre la INFIDELIDAD en Pleno Aeropuerto… y Todo SALE MUY MAL",
       "recent": {
         "views": 0,
-        "likes": 669,
+        "likes": 574,
         "sample": 6
       },
       "videos": [
         {
+          "id": "YBzjjW0NNsU",
+          "title": "Cuando un Pasajero Descubre la INFIDELIDAD en Pleno Aeropuerto… y Todo SALE MUY MAL",
+          "viewCount": "0",
+          "likeCount": "9"
+        },
+        {
           "id": "fU8bnmaf2h4",
           "title": "Parejas ARROGANTES Rechazan una Advertencia… y lo Pagan Muy Caro",
           "viewCount": "0",
-          "likeCount": "134"
+          "likeCount": "136"
         },
         {
           "id": "GHmwfZ-kZ5g",
           "title": "Así Terminaron los Padres que Manejaban EBRIOS… (Karma Instantáneo)",
           "viewCount": "0",
-          "likeCount": "90"
+          "likeCount": "92"
         },
         {
           "id": "p8HopbmI78Q",
@@ -49,13 +55,7 @@
           "id": "QqkOiRe1Oo8",
           "title": "Cuando PASAJEROS TÓXICOS se Creen DUEÑOS del AEROPUERTO (Les SALE MUY MAL)",
           "viewCount": "0",
-          "likeCount": "124"
-        },
-        {
-          "id": "Tqs21l94YL0",
-          "title": "Clientes PREPOTENTE Causan CAOS en Restaurante… (Karma Instantáneo)",
-          "viewCount": "0",
-          "likeCount": "109"
+          "likeCount": "125"
         }
       ],
       "source": "youtube-public-snapshot"
@@ -68,14 +68,14 @@
       "channelId": "UCEMXB9t_RqxXjSmWER1cPsw",
       "thumbnail": "https://yt3.ggpht.com/LRf1OW0txRPzsAg43UU2Aqc-6kXxjnvdoF38itrocglVhWTx--j3jiKOXlb_D35PjnMO9QT2FN1Mfw=s1600-c-fcrop64=1,00002000ffffdfff-rw-nd-v1",
       "statistics": {
-        "viewCount": "6615538",
+        "viewCount": "6616684",
         "subscriberCount": "134000",
         "videoCount": "99"
       },
       "latestTitle": "EL PAPA NEGRO – El Secreto MÁS TERRADOR del Vaticano",
       "recent": {
         "views": 0,
-        "likes": 9187,
+        "likes": 9191,
         "sample": 6
       },
       "videos": [
@@ -83,13 +83,13 @@
           "id": "baD_8URpZcQ",
           "title": "EL PAPA NEGRO – El Secreto MÁS TERRADOR del Vaticano",
           "viewCount": "0",
-          "likeCount": "468"
+          "likeCount": "469"
         },
         {
           "id": "HYY2EP7OmJA",
           "title": "Paracelso y el Conocimiento PROHIBIDO de los Elementales",
           "viewCount": "0",
-          "likeCount": "2093"
+          "likeCount": "2094"
         },
         {
           "id": "mrBMhs-kjj0",
@@ -101,7 +101,7 @@
           "id": "aXpBPvHesMo",
           "title": "Saturno NO Es un Planeta - es una Prisión para Almas",
           "viewCount": "0",
-          "likeCount": "5172"
+          "likeCount": "5174"
         },
         {
           "id": "xWpAKwyP2nw",
@@ -126,7 +126,7 @@
       "channelId": "UCy-aPWvyq50o6sH5rtDJgFQ",
       "thumbnail": "https://yt3.googleusercontent.com/ytc/AIdro_nMdYoxwG2uEsL6nBTHfVJJWktEYST0PWQEyeHFu_I0sA=s88-c-k-c0x00ffffff-no-rj-mo",
       "statistics": {
-        "viewCount": "4829725",
+        "viewCount": "4829891",
         "subscriberCount": "21900",
         "videoCount": "361"
       },
@@ -184,7 +184,7 @@
       "channelId": "UCmNBIEv7uz_zDnZkGfxwasQ",
       "thumbnail": "https://yt3.googleusercontent.com/Qb1-MNczZat1HZ379iIQdB-rL0rButnN8jTGibddWg2nSftYd3gBqng2Uefjn9GEWKux1G1Y=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "44347296",
+        "viewCount": "44352326",
         "subscriberCount": "98000",
         "videoCount": "103"
       },
@@ -242,17 +242,23 @@
       "channelId": "UCJkKWzALVuCW92ejSscIUFg",
       "thumbnail": "https://yt3.googleusercontent.com/FnFnBp0cVlzkSEuD3onn7-Y1OLH8MDlvviv0trWaxGkaueEkTtH_py5QD1_H7gyRJtCCPCWA-Hc=s160-c-k-c0x00ffffff-no-rj",
       "statistics": {
-        "viewCount": "1536012",
-        "subscriberCount": "7760",
-        "videoCount": "65"
+        "viewCount": "1536554",
+        "subscriberCount": "7770",
+        "videoCount": "66"
       },
-      "latestTitle": "10 marcas de loción con químicos TÓXICOS que debes EVITAR (y 4 que sí son seguras)",
+      "latestTitle": "V30",
       "recent": {
         "views": 0,
-        "likes": 84,
+        "likes": 71,
         "sample": 6
       },
       "videos": [
+        {
+          "id": "lrAek3yORyk",
+          "title": "V30",
+          "viewCount": "0",
+          "likeCount": "3"
+        },
         {
           "id": "XSuSiHnELAc",
           "title": "10 marcas de loción con químicos TÓXICOS que debes EVITAR (y 4 que sí son seguras)",
@@ -282,12 +288,6 @@
           "title": "Las 20 mejores marcas de belleza coreana en las que la gente confía (recomendadas por expertos)",
           "viewCount": "0",
           "likeCount": "12"
-        },
-        {
-          "id": "L7mmDGhmfj4",
-          "title": "10 marcas coreanas que son MEJORES que las marcas de belleza de lujo y POR QUÉ",
-          "viewCount": "0",
-          "likeCount": "16"
         }
       ],
       "source": "youtube-public-snapshot"
